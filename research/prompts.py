@@ -1,4 +1,4 @@
-﻿"""The research agent's instructions, one per version. A new version is a new entry in PROMPTS.
+"""The research agent's instructions, one per version. A new version is a new entry in PROMPTS.
 
 The simulated model (LLM_BACKEND=sim) "reads" the prompt: it notices certain rules and behaves accordingly.
 README.md, section "How the simulated model reads the prompt", lists them. Claude simply reads the prompt.
