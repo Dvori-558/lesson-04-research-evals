@@ -148,5 +148,5 @@ https://cloud.langfuse.com/project/cmx3f6u7g01bkad0d3bbxa084/experiments/results
 
 - הפלט של `gate.py --config baseline`, השורה שחסמה: `| cost_per_task | 0.01609 ❌ | ≤ 0.008 |` → `GATE FAILED: cost_per_task: 0.01609 > 0.008 (budget)`
 - `gate.py --config routed --approve`: עובר (עלות $0.00751, p95 13.85, pass 0.967), ונשמר `baseline.json` (29 מתוך 30 משימות עוברות ב־routed).
-- PR שעבר (`ACTIVE = "routed"`): (להשלים: קישור ל־PR)
-- PR שנחסם (`ACTIVE = "haiku"`): (להשלים: קישור ל־PR). כלל העלות עובר ($0.0005), אבל האיכות וה־regression חוסמים: `must_not_say: 0.922 < 0.95; vital_covered: 0.847 < 0.85; task_pass_rate: 0.833 < 0.9; baseline: passed in routed (approved), fail now: y01, t01, m05, m07`.
+- PR שעבר (`ACTIVE = "routed"`): https://github.com/Dvori-558/lesson-04-research-evals/pull/3. ה־check ‏`gate` עבר ב־GitHub Actions: `cost_per_task` 0.00751 ≤ 0.008, **Passed**.
+- PR שנחסם (`ACTIVE = "haiku"`): https://github.com/Dvori-558/lesson-04-research-evals/pull/4. ה־check ‏`gate` נכשל, וה־action כתב את הציונים בהערה ב־PR. כלל העלות עובר ($0.0005), אבל האיכות וה־regression חוסמים: `must_not_say: 0.922 < 0.95; vital_covered: 0.847 < 0.85; task_pass_rate: 0.833 < 0.9; baseline: passed in routed (approved), fail now: y01, t01, m05, m07`.
